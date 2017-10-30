@@ -36,6 +36,4 @@ apply plugin: 'org.sonarqube'
 -Dsonar.host.url=http://localhost:9000 
 -Dsonar.login=fde58f9f303bea671be4c89d993bd2d2cc1935ac
 ***
-Setting up Angular 2 project from scratch : 
-https://dzone.com/articles/setting-up-your-first-angular-2-project
-***
+
