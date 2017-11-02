@@ -1,5 +1,7 @@
 Setting up an Angular Application
 
+http://onehungrymind.com/build-a-simple-website-with-angular-2/
+
 https://www.tektutorialshub.com/angular-webpack-tutorial/
 
 The Setting up and angular Application requires the following steps
